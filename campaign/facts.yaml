@@ -35,6 +35,34 @@ garden:
   value: "a large tropical garden"
   verified: true
   source: "Owner confirmed 2026-11-18"
+year_built:
+  value: "built 2019"
+  verified: false
+  source: "Bali Home Immo listing RF1751 (fetched 2026-12-22) — owner to confirm"
+bathrooms_total:
+  value: "3 bathrooms (2 ensuite + guest toilet)"
+  verified: false
+  source: "Bali Home Immo listing RF1751 (fetched 2026-12-22) — owner to confirm"
+garage:
+  value: "garage parking for 1 car"
+  verified: false
+  source: "Bali Home Immo listing RF1751 (fetched 2026-12-22) — owner to confirm"
+utilities:
+  value: "7,700 W electricity, drilled well water, fibre internet, 3 air conditioners"
+  verified: false
+  source: "Bali Home Immo listing RF1751 (fetched 2026-12-22) — owner to confirm"
+nearby:
+  value: "walking distance to Jungle Padel; about 5 minutes' drive to central Canggu"
+  verified: false
+  source: "Bali Home Immo listing RF1751 (fetched 2026-12-22) — owner to confirm" — test the route before using in copy
+expansion_potential:
+  value: "room on the land for an additional two-room duplex"
+  verified: false
+  source: "Bali Home Immo listing RF1751 (fetched 2026-12-22) — owner to confirm" — NOT for public copy until zoning/permits (KKPR/PBG) are checked
+monthly_rental_offer:
+  value: "also offered for monthly rental, 4-month minimum"
+  verified: false
+  source: "Bali Home Immo listing RF1751 (fetched 2026-12-22) — owner to confirm" — check against the current lease to Feb 2027
 owner_design_story:
   value: "the owners shaped the design of the house"
   verified: false
@@ -46,13 +74,13 @@ beach_distance:
   verified: false
   source: "Unverified. State mode (drive/scooter) after testing the route. Not used in any copy yet."
 asking_price:
-  value: null
+  value: "IDR 6,633,499,177"
   verified: false
-  source: "Needs fresh comparable valuation"
+  source: "Bali Home Immo listing RF1751 (fetched 2026-12-22) — owner to confirm"
 tenure:
-  value: null          # e.g. leasehold until YYYY / Hak Pakai — from documents only
+  value: "leasehold, 20 years"
   verified: false
-  source: "Notary / legal review"
+  source: "Bali Home Immo listing RF1751 (fetched 2026-12-22) — owner to confirm"; start/expiry year not stated — confirm from lease
 tenancy_until:
   value: "Feb 2027"
   verified: false
