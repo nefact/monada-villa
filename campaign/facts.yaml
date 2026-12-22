@@ -63,6 +63,10 @@ monthly_rental_offer:
   value: "also offered for monthly rental, 4-month minimum"
   verified: false
   source: "Bali Home Immo listing RF1751 (fetched 2026-12-22) — owner to confirm — check against the current lease to Feb 2027"
+address:
+  value: "Monada, Jl. Dalem Wr. No.1, Pererenan, Mengwi, Badung, Bali 80351"
+  verified: true
+  source: "Owner Google Maps link, 2026-12-22"
 owner_design_story:
   value: "the owners shaped the design of the house"
   verified: false
@@ -74,13 +78,13 @@ beach_distance:
   verified: false
   source: "Unverified. State mode (drive/scooter) after testing the route. Not used in any copy yet."
 asking_price:
-  value: "IDR 6,633,499,177"
-  verified: false
-  source: "Bali Home Immo listing RF1751 (fetched 2026-12-22) — owner to confirm"
+  value: "US$340,000"
+  verified: true
+  source: "Owner, 2026-12-22 (public listing RF1751 shows IDR 6,633,499,177 - align)"
 tenure:
-  value: "leasehold, 20 years"
-  verified: false
-  source: "Bali Home Immo listing RF1751 (fetched 2026-12-22) — owner to confirm — start/expiry year not stated — confirm from lease"
+  value: "leasehold, 20 years 11 months"
+  verified: true
+  source: "Owner, 2026-12-22 - confirm start/end date in lease"
 tenancy_until:
   value: "Feb 2027"
   verified: false
