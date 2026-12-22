@@ -54,15 +54,15 @@ utilities:
 nearby:
   value: "walking distance to Jungle Padel; about 5 minutes' drive to central Canggu"
   verified: false
-  source: "Bali Home Immo listing RF1751 (fetched 2026-12-22) — owner to confirm" — test the route before using in copy
+  source: "Bali Home Immo listing RF1751 (fetched 2026-12-22) — owner to confirm — test the route before using in copy"
 expansion_potential:
   value: "room on the land for an additional two-room duplex"
   verified: false
-  source: "Bali Home Immo listing RF1751 (fetched 2026-12-22) — owner to confirm" — NOT for public copy until zoning/permits (KKPR/PBG) are checked
+  source: "Bali Home Immo listing RF1751 (fetched 2026-12-22) — owner to confirm — NOT for public copy until zoning/permits (KKPR/PBG) are checked"
 monthly_rental_offer:
   value: "also offered for monthly rental, 4-month minimum"
   verified: false
-  source: "Bali Home Immo listing RF1751 (fetched 2026-12-22) — owner to confirm" — check against the current lease to Feb 2027
+  source: "Bali Home Immo listing RF1751 (fetched 2026-12-22) — owner to confirm — check against the current lease to Feb 2027"
 owner_design_story:
   value: "the owners shaped the design of the house"
   verified: false
@@ -80,7 +80,7 @@ asking_price:
 tenure:
   value: "leasehold, 20 years"
   verified: false
-  source: "Bali Home Immo listing RF1751 (fetched 2026-12-22) — owner to confirm"; start/expiry year not stated — confirm from lease
+  source: "Bali Home Immo listing RF1751 (fetched 2026-12-22) — owner to confirm — start/expiry year not stated — confirm from lease"
 tenancy_until:
   value: "Feb 2027"
   verified: false
